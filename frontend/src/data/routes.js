@@ -44,6 +44,8 @@ const STATIC_ROUTES = [
   { path: '/', ...META.home, priority: 1.0, changefreq: 'weekly' },
   { path: '/auckland-airport-shuttle', ...META.airport, priority: 0.9, changefreq: 'monthly' },
   { path: '/book-now', ...META.bookNow, priority: 0.9, changefreq: 'monthly' },
+  // Fixed-price day tours, mirrored from the platform (English only).
+  { path: '/hobbiton-tours', title: 'Private Hobbiton Day Tours from Auckland', desc: 'Private Hobbiton day tours from anywhere in Auckland from $650 per vehicle, GST included. Add the Waitomo Glowworm Caves. Book and pay online.', priority: 0.8, changefreq: 'monthly' },
   { path: '/services', ...META.services, priority: 0.8, changefreq: 'monthly' },
   { path: '/cruise-transfers', ...META.cruise, priority: 0.7, changefreq: 'monthly' },
   { path: '/hobbiton-transfers', ...META.hobbiton, priority: 0.7, changefreq: 'monthly' },
