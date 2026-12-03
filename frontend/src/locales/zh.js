@@ -1,5 +1,8 @@
 // 简体中文。结构必须与 en.js 完全一致（相同的键、相同的数组长度）。
-export default {
+import dayTrips from './trips/zh.js'
+import extra, { areas as extraAreas } from './extra/zh.js'
+
+const base = {
   nav: { home: '首页', airport: '机场接送', services: '服务', cruise: '邮轮接送', about: '关于我们', contact: '联系我们', bookRide: '立即预订', call: '致电' },
   common: {
     getPrice: '获取即时报价',
@@ -356,3 +359,5 @@ export default {
     privacy: { title: "隐私政策", desc: "Auckland Shuttles 及其运营方 Gap Digital 如何收集、使用和保护您的个人信息。" },
   },
 }
+
+export default { ...base, areas: { ...base.areas, ...extraAreas }, dayTrips, extra }

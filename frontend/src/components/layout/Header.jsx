@@ -18,6 +18,7 @@ export default function Header() {
     { label: t('nav.airport'), path: '/auckland-airport-shuttle' },
     { label: t('nav.services'), path: '/services' },
     { label: t('nav.cruise'), path: '/cruise-transfers' },
+    { label: t('extra.nav.dayTrips'), path: '/day-trips' },
     { label: t('nav.about'), path: '/about' },
     { label: t('nav.contact'), path: '/contact' },
   ]

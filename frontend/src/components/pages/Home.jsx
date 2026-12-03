@@ -6,6 +6,7 @@ import GoogleReviews from '../GoogleReviews'
 import PageMeta from '../PageMeta'
 import { fadeUp, SectionHeading, FeatureGrid, Faq, CtaBand, withIcons } from '../Sections'
 import { AREAS } from '../../data/areas'
+import { TripLinks } from './TripLanding'
 import { PHONE_DISPLAY, PHONE_TEL } from '../../config/siteConfig'
 
 // Icons and links pair with the translated items in locales/*.js by position.
@@ -171,7 +172,7 @@ export default function Home() {
           <SectionHeading eyebrow={t('home.areasEyebrow')} title={t('home.areasTitle')}>
             {t('home.areasText')}
           </SectionHeading>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {Object.entries(AREAS).map(([slug, a]) => (
               <Link
                 key={slug}
@@ -192,6 +193,19 @@ export default function Home() {
           <p className="text-center text-sm text-slate-500 mt-6">
             {t('home.areasNote')}{' '}
             <Link to="/book-now" className="text-brand font-semibold hover:underline">{t('home.areasNoteLink')}</Link>
+          </p>
+        </div>
+      </section>
+
+      {/* ── DAY TRIPS ───────────────────────────────────────── */}
+      <section className="section-padding bg-slate-50">
+        <div className="container-max">
+          <SectionHeading eyebrow={t('extra.home.tripsEyebrow')} title={t('extra.home.tripsTitle')}>
+            {t('extra.home.tripsText')}
+          </SectionHeading>
+          <TripLinks />
+          <p className="text-center mt-8">
+            <Link to="/day-trips" className="text-brand font-semibold hover:underline">{t('extra.home.tripsLink')}</Link>
           </p>
         </div>
       </section>

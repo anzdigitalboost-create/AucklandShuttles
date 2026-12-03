@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Mountain, Clock, Users, CalendarCheck, DoorOpen, Route } from 'lucide-react'
 import PageMeta from '../PageMeta'
 import { PageHero, SectionHeading, FeatureGrid, Faq, CtaBand, withIcons } from '../Sections'
+import { MoreTrips } from './TripLanding'
 
 const FEATURE_ICONS = [DoorOpen, Clock, Users, Route, CalendarCheck, Mountain]
 
@@ -25,9 +26,11 @@ export default function HobbitonTransfers() {
       <section className="section-padding bg-slate-50">
         <div className="container-max">
           <SectionHeading eyebrow={t('common.questions')} title={t('hobbiton.faqTitle')} />
-          <Faq items={t('hobbiton.faqs')} />
+          <Faq items={[...t('hobbiton.faqs'), ...t('extra.hobbitonFaqs')]} />
         </div>
       </section>
+
+      <MoreTrips exclude="hobbiton" />
 
       <CtaBand title={t('hobbiton.ctaTitle')} />
     </div>

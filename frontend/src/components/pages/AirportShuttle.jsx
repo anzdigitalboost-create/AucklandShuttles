@@ -44,6 +44,20 @@ export default function AirportShuttle() {
         </div>
       </section>
 
+      {/* ── DOOR TO DOOR ────────────────────────────────────── */}
+      <section className="section-padding pt-0">
+        <div className="container-max">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-brand font-semibold text-sm uppercase tracking-wider mb-3">{t('extra.airport.doorEyebrow')}</p>
+            <h2 className="text-3xl font-extrabold text-ink mb-4 tracking-tight">{t('extra.airport.doorTitle')}</h2>
+            <p className="text-lg text-slate-600 leading-relaxed mb-5">{t('extra.airport.doorText')}</p>
+            <Link to="/pricing" className="inline-flex items-center gap-1.5 text-brand font-semibold hover:underline">
+              {t('extra.airport.priceLink')} <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* ── INCLUDED ────────────────────────────────────────── */}
       <section className="section-padding bg-slate-50">
         <div className="container-max">

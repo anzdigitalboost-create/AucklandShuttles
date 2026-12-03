@@ -1,6 +1,9 @@
 // Français. La structure doit correspondre exactement à en.js (mêmes clés,
 // mêmes longueurs de listes).
-export default {
+import dayTrips from './trips/fr.js'
+import extra, { areas as extraAreas } from './extra/fr.js'
+
+const base = {
   nav: { home: 'Accueil', airport: 'Navette aéroport', services: 'Services', cruise: 'Croisières', about: 'À propos', contact: 'Contact', bookRide: 'Réserver', call: 'Appeler' },
   common: {
     getPrice: 'Obtenir un prix immédiat',
@@ -357,3 +360,5 @@ export default {
     privacy: { title: "Politique de confidentialité", desc: "Comment Auckland Shuttles et son exploitant Gap Digital collectent, utilisent et protègent vos données personnelles." },
   },
 }
+
+export default { ...base, areas: { ...base.areas, ...extraAreas }, dayTrips, extra }

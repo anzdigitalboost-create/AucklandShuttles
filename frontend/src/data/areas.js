@@ -89,4 +89,38 @@ export const AREAS = {
       { title: 'Any hour', text: 'Red-eye departures and midnight arrivals are routine. Pickups between 11pm and 5:59am carry a $15 night surcharge, shown before you pay.' },
     ],
   },
+  // Suburb pages — added where Search Console showed suburb-level queries
+  // ("howick to auckland airport", "papakura to auckland airport").
+  howick: {
+    name: 'Howick',
+    short: 'Howick',
+    driveTime: '25–35',
+    seoTitle: 'Howick to Auckland Airport Shuttle — Private, Door to Door',
+    seoDesc:
+      'Private airport shuttle between Howick and Auckland Airport. Door-to-door pickups in Howick, Cockle Bay, Mellons Bay, Highland Park and Bucklands Beach. Fixed price, flight tracking, book online.',
+    intro:
+      'Getting from Howick to the airport by public transport means changing buses or trains with your bags. A pre-booked shuttle is the simple option: one vehicle from your driveway to the terminal doors, at a price you see before you pay.',
+    suburbs: ['Howick', 'Mellons Bay', 'Cockle Bay', 'Shelly Park', 'Highland Park', 'Botany Downs', 'Dannemora', 'Half Moon Bay', 'Bucklands Beach', 'Eastern Beach'],
+    points: [
+      { title: 'Through Botany and Manukau', text: 'The usual run goes south through Botany and Manukau to the airport. We allow for weekday peaks on the way.' },
+      { title: 'Early flights from the east', text: 'Morning traffic out of East Auckland builds early on weekdays. Book the pickup time you want and we plan around it.' },
+      { title: 'Whole family, one vehicle', text: 'Vans seat up to 11 passengers with luggage, and child seats are free when requested at booking.' },
+    ],
+  },
+  papakura: {
+    name: 'Papakura',
+    short: 'Papakura',
+    driveTime: '20–25',
+    seoTitle: 'Papakura to Auckland Airport Shuttle — Private Transfer',
+    seoDesc:
+      'Private airport shuttle between Papakura and Auckland Airport. Door-to-door pickups in Papakura, Takanini, Drury, Karaka and Conifer Grove. Fixed price, flight tracking, 24/7, book online.',
+    intro:
+      'From Papakura the airport is a short motorway run, but only if someone is driving. Your shuttle collects you at the door and takes you straight to the terminal, with no parking to pay for while you are away.',
+    suburbs: ['Papakura', 'Takanini', 'Conifer Grove', 'Pahurehure', 'Rosehill', 'Red Hill', 'Opaheke', 'Drury', 'Karaka', 'Ardmore'],
+    points: [
+      { title: 'A short motorway run', text: 'Off-peak, the drive up the Southern Motorway and across to the airport is quick. Weekday mornings are slower, so allow a margin.' },
+      { title: 'No airport parking', text: 'Leave the car at home. A return shuttle booked together means a driver is waiting when you land.' },
+      { title: 'Drury and Karaka covered', text: 'New subdivisions and rural addresses south of Papakura are fine — the address search on the booking page finds them.' },
+    ],
+  },
 }

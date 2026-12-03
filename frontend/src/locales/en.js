@@ -11,7 +11,10 @@ const areas = Object.fromEntries(
   }])
 )
 
-export default {
+import dayTrips from './trips/en.js'
+import extra from './extra/en.js'
+
+const base = {
   nav: { home: 'Home', airport: 'Airport Shuttle', services: 'Services', cruise: 'Cruise', about: 'About', contact: 'Contact', bookRide: 'Book a Shuttle', call: 'Call' },
   common: {
     getPrice: 'Get an Instant Price',
@@ -312,3 +315,6 @@ export default {
     privacy: { title: "Privacy Policy", desc: "How Auckland Shuttles and its operator Gap Digital collect, use and protect your personal information." },
   },
 }
+
+// Day-trip and pricing copy live in their own files to keep this one readable.
+export default { ...base, dayTrips, extra }

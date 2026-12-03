@@ -33,7 +33,7 @@ export default function CruiseTransfers() {
       <section className="section-padding">
         <div className="container-max">
           <SectionHeading eyebrow={t('common.questions')} title={t('cruise.faqTitle')} />
-          <Faq items={t('cruise.faqs')} />
+          <Faq items={[...t('cruise.faqs'), ...t('extra.cruiseFaqs')]} />
         </div>
       </section>
 

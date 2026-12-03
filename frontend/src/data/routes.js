@@ -4,6 +4,9 @@
 // for the static pages mirror the <PageMeta> values inside each page
 // component — keep them in sync when page meta changes.
 import { AREAS } from './areas.js'
+import { TRIPS } from './trips.js'
+import tripsEn from '../locales/trips/en.js'
+import extraEn from '../locales/extra/en.js'
 
 export const META = {
   home: {
@@ -40,23 +43,42 @@ export const META = {
   },
 }
 
+// `titleKey` / `descKey` name the same text in the locale files, so the
+// prerender step can write each page's head in every language. Pages marked
+// `translated: false` exist in English only and get no language versions.
 const STATIC_ROUTES = [
-  { path: '/', ...META.home, priority: 1.0, changefreq: 'weekly' },
-  { path: '/auckland-airport-shuttle', ...META.airport, priority: 0.9, changefreq: 'monthly' },
-  { path: '/book-now', ...META.bookNow, priority: 0.9, changefreq: 'monthly' },
-  { path: '/services', ...META.services, priority: 0.8, changefreq: 'monthly' },
-  { path: '/cruise-transfers', ...META.cruise, priority: 0.7, changefreq: 'monthly' },
-  { path: '/hobbiton-transfers', ...META.hobbiton, priority: 0.7, changefreq: 'monthly' },
-  { path: '/about', ...META.about, priority: 0.5, changefreq: 'yearly' },
-  { path: '/contact', ...META.contact, priority: 0.5, changefreq: 'yearly' },
+  { path: '/', ...META.home, descKey: 'meta.home.desc', priority: 1.0, changefreq: 'weekly' },
+  { path: '/auckland-airport-shuttle', ...META.airport, titleKey: 'meta.airport.title', descKey: 'meta.airport.desc', priority: 0.9, changefreq: 'monthly' },
+  { path: '/book-now', ...META.bookNow, translated: false, body: false, priority: 0.9, changefreq: 'monthly' },
+  { path: '/services', ...META.services, titleKey: 'meta.services.title', descKey: 'meta.services.desc', priority: 0.8, changefreq: 'monthly' },
+  { path: '/cruise-transfers', ...META.cruise, titleKey: 'meta.cruise.title', descKey: 'meta.cruise.desc', priority: 0.7, changefreq: 'monthly' },
+  { path: '/hobbiton-transfers', ...META.hobbiton, titleKey: 'meta.hobbiton.title', descKey: 'meta.hobbiton.desc', priority: 0.7, changefreq: 'monthly' },
+  { path: '/day-trips', title: tripsEn.hub.metaTitle, desc: tripsEn.hub.metaDesc, titleKey: 'dayTrips.hub.metaTitle', descKey: 'dayTrips.hub.metaDesc', priority: 0.8, changefreq: 'monthly' },
+  { path: '/pricing', title: extraEn.pricing.metaTitle, desc: extraEn.pricing.metaDesc, titleKey: 'extra.pricing.metaTitle', descKey: 'extra.pricing.metaDesc', priority: 0.6, changefreq: 'monthly' },
+  { path: '/about', ...META.about, titleKey: 'meta.about.title', descKey: 'meta.about.desc', priority: 0.5, changefreq: 'yearly' },
+  { path: '/contact', ...META.contact, titleKey: 'meta.contact.title', descKey: 'meta.contact.desc', priority: 0.5, changefreq: 'yearly' },
+  { path: '/terms-and-conditions', title: 'Terms & Conditions', desc: 'Booking terms for Auckland Shuttles, operated by Gap Digital: payment, cancellation and refunds, waiting time, luggage and liability.', translated: false, priority: 0.3, changefreq: 'yearly' },
+  { path: '/privacy-policy', title: 'Privacy Policy', desc: 'How Auckland Shuttles and its operator Gap Digital collect, use and protect your personal information.', translated: false, priority: 0.3, changefreq: 'yearly' },
 ]
 
 const AREA_ROUTES = Object.entries(AREAS).map(([slug, a]) => ({
   path: `/areas/${slug}`,
   title: a.seoTitle,
   desc: a.seoDesc,
+  titleKey: `areas.${slug}.seoTitle`,
+  descKey: `areas.${slug}.seoDesc`,
   priority: 0.8,
   changefreq: 'monthly',
 }))
 
-export const ROUTES = [...STATIC_ROUTES, ...AREA_ROUTES]
+const TRIP_ROUTES = TRIPS.map((slug) => ({
+  path: `/day-trips/${slug}`,
+  title: tripsEn.items[slug].metaTitle,
+  desc: tripsEn.items[slug].metaDesc,
+  titleKey: `dayTrips.items.${slug}.metaTitle`,
+  descKey: `dayTrips.items.${slug}.metaDesc`,
+  priority: 0.7,
+  changefreq: 'monthly',
+}))
+
+export const ROUTES = [...STATIC_ROUTES, ...AREA_ROUTES, ...TRIP_ROUTES]

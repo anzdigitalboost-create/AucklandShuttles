@@ -2,6 +2,11 @@ import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import LanguageDetector from 'i18next-browser-languagedetector'
 import en from './locales/en.js'
+import { pathLang } from './lib/lang.js'
+
+// The same module runs at build time (scripts/prerender.mjs renders every page
+// to static HTML), where there is no window or document.
+const isBrowser = typeof window !== 'undefined'
 
 export const SUPPORTED_LANGUAGES = [
   { code: 'en', nativeName: 'English', flag: '🇬🇧' },
@@ -34,8 +39,19 @@ async function loadLanguage(lng) {
   }
 }
 
+// A language prefix in the URL (/ja/services) always wins: it is what the
+// visitor, or the search result they clicked, asked for.
+const detector = new LanguageDetector()
+detector.addDetector({
+  name: 'path',
+  lookup() {
+    const lng = pathLang(window.location.pathname)
+    return lng === 'en' ? undefined : lng
+  },
+})
+
+if (isBrowser) i18n.use(detector)
 i18n
-  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources: { en: { translation: en } },
@@ -47,7 +63,7 @@ i18n
     returnObjects: true,
     interpolation: { escapeValue: false },
     detection: {
-      order: ['querystring', 'localStorage', 'navigator'],
+      order: ['path', 'querystring', 'localStorage', 'navigator'],
       lookupQuerystring: 'lang',
       caches: ['localStorage'],
     },
@@ -59,7 +75,7 @@ i18n
 // fire for the language detected at startup (e.g. ?lang=zh), so set it once
 // here as well.
 const setHtmlLang = (lng) => {
-  document.documentElement.lang = (lng || 'en').split('-')[0]
+  if (isBrowser) document.documentElement.lang = (lng || 'en').split('-')[0]
 }
 
 i18n.on('languageChanged', (lng) => {
@@ -69,6 +85,9 @@ i18n.on('languageChanged', (lng) => {
 // i18n.language is the detected language; resolvedLanguage would still be
 // 'en' here because the detected language's chunk has not loaded yet.
 setHtmlLang(i18n.language)
-loadLanguage(i18n.language)
+
+// Resolves once the starting language is loaded. main.jsx waits for it before
+// the first render, so a translated page never flashes English first.
+export const ready = isBrowser ? loadLanguage(i18n.language) : Promise.resolve()
 
 export default i18n

@@ -85,6 +85,20 @@ components contain no hard-coded copy, they call `t('section.key')`.
 - Icons and links are paired with translated list items **by position** (see
   the `*_ICONS` arrays in each page). Reordering a list in the locales means
   reordering the matching array.
+- Copy added after launch lives in two sub-folders that each locale file
+  merges in at the bottom: `locales/trips/<lang>.js` (day-trip pages, exposed
+  as `dayTrips.*`) and `locales/extra/<lang>.js` (pricing page, new suburb
+  area translations, and additions to the airport, cruise, Hobbiton and home
+  pages, exposed as `extra.*`). The same mirror rule and build check apply.
+- **Each language has its own URL path.** English is the bare path
+  (`/services`); the others are prefixed (`/ja/services`, `/zh/…`). Helpers
+  are in `src/lib/lang.js`. `main.jsx` sets the router `basename` from the
+  prefix, so components keep writing plain `<Link to="/services">` and stay
+  in the visitor's language. Never hard-code a language prefix in a link.
+  The language switcher navigates to the other language's URL. Old
+  `?lang=xx` links are redirected to the prefixed URL in `main.jsx`.
+- An unprefixed URL still follows a remembered choice or the browser language
+  for the visitor, but its canonical stays English: the URL decides.
 - English is in the main bundle; the other languages are lazy-loaded chunks
   (`src/i18n.js`), fetched only when a visitor uses that language.
 - Suburb names, street names, "Auckland Shuttles" and "Book A Ride NZ" stay
@@ -93,20 +107,41 @@ components contain no hard-coded copy, they call `t('section.key')`.
   (mirrored verbatim from the platform — translate them there, not here) and
   the Terms and Privacy pages (English only, with a translated notice; do not
   machine-translate legal text without the owner's sign-off).
-- The prerendered HTML snapshots and sitemap are English; `?lang=xx`
-  variants are rendered in the browser.
+- Every translated route is prerendered in all six languages with its full
+  page content (see "SEO infrastructure"). Pages marked `translated: false`
+  in `data/routes.js` (booking, Terms, Privacy) are English only; pass
+  `translated={false}` to `<PageMeta>` on such pages.
 
 ## SEO infrastructure
 
 - Area landing pages (`/areas/<slug>`) are data-driven from
   `frontend/src/data/areas.js` — add an area there and the route, footer
   link, home-page card, prerender snapshot and sitemap entry all follow.
+  Besides the five regions there are suburb pages (Howick, Papakura), added
+  where Search Console showed suburb-level queries; their translations are in
+  `locales/extra/<lang>.js` (`areas` export).
 - Page titles and descriptions live in `META` in `frontend/src/data/routes.js`
   and are used by both `<PageMeta>` and the prerender step, so they cannot
   drift apart.
-- `frontend/scripts/prerender.mjs` runs as part of `npm run build`: it writes
-  a static `dist/<route>/index.html` per route and generates
-  `dist/sitemap.xml`.
+- Day-trip pages (`/day-trips` and `/day-trips/<slug>`) are driven by the slug
+  list in `frontend/src/data/trips.js` plus `locales/trips/<lang>.js`. They
+  describe private transport only: no tickets, no guiding, no prices. Only add
+  a destination the business actually drives to.
+- `/pricing` explains how the fixed price is worked out. It states no fares.
+  Re-check `api/_lib/pricing.js` in the platform repo before changing it.
+- `npm run build` runs three steps: the client build, a server build of
+  `src/entry-server.jsx` into `.ssr/` (git-ignored), then
+  `frontend/scripts/prerender.mjs`, which renders every route in every
+  language to `dist/<route>/index.html` and `dist/<lang>/<route>/index.html`
+  **with the page body**, not an empty shell, and writes `dist/sitemap.xml`
+  (one entry per language URL). The build fails if a page renders no `<h1>`.
+- Because pages are rendered at build time, code that runs during render must
+  not touch `window`, `document` or `localStorage`; keep those in effects or
+  event handlers.
+- `vercel.json` sends URLs without a snapshot to `dist/app-shell.html`, an
+  empty shell with no canonical, so they never pose as the home page. The
+  Stripe return pages (`/payment-success`, `/payment/success`) get their own
+  copy of that shell as static files, so they never depend on the rewrite.
 
 ## Deploy
 

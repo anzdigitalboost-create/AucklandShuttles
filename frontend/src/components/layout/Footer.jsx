@@ -16,6 +16,8 @@ export default function Footer() {
         { label: t('footer.allServices'), path: '/services' },
         { label: t('footer.cruise'), path: '/cruise-transfers' },
         { label: t('footer.hobbiton'), path: '/hobbiton-transfers' },
+        { label: t('dayTrips.footer'), path: '/day-trips' },
+        { label: t('extra.footer.pricing'), path: '/pricing' },
         { label: t('footer.bookOnline'), path: '/book-now' },
       ],
     },

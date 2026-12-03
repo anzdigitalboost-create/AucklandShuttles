@@ -1,5 +1,8 @@
 // 한국어. 구조는 en.js 와 완전히 같아야 합니다(같은 키, 같은 배열 길이).
-export default {
+import dayTrips from './trips/ko.js'
+import extra, { areas as extraAreas } from './extra/ko.js'
+
+const base = {
   nav: { home: '홈', airport: '공항 셔틀', services: '서비스', cruise: '크루즈 픽업', about: '소개', contact: '문의하기', bookRide: '지금 예약', call: '전화' },
   common: {
     getPrice: '즉시 요금 확인',
@@ -356,3 +359,5 @@ export default {
     privacy: { title: "개인정보 처리방침", desc: "Auckland Shuttles와 운영사 Gap Digital이 개인정보를 수집, 이용, 보호하는 방법." },
   },
 }
+
+export default { ...base, areas: { ...base.areas, ...extraAreas }, dayTrips, extra }

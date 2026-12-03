@@ -7,6 +7,10 @@ import Services from './components/pages/Services'
 import AreaLanding, { AREAS } from './components/pages/AreaLanding'
 import CruiseTransfers from './components/pages/CruiseTransfers'
 import HobbitonTransfers from './components/pages/HobbitonTransfers'
+import DayTrips from './components/pages/DayTrips'
+import TripLanding from './components/pages/TripLanding'
+import Pricing from './components/pages/Pricing'
+import { TRIPS } from './data/trips'
 import About from './components/pages/About'
 import Contact from './components/pages/Contact'
 import Terms from './components/pages/Terms'
@@ -45,6 +49,11 @@ export default function App() {
           <Route path="services" element={<Services />} />
           <Route path="cruise-transfers" element={<CruiseTransfers />} />
           <Route path="hobbiton-transfers" element={<HobbitonTransfers />} />
+          <Route path="pricing" element={<Pricing />} />
+          <Route path="day-trips" element={<DayTrips />} />
+          {TRIPS.map((slug) => (
+            <Route key={slug} path={`day-trips/${slug}`} element={<TripLanding trip={slug} />} />
+          ))}
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
           <Route path="terms-and-conditions" element={<Terms />} />
