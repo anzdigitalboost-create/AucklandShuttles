@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Mountain, Clock, Users, CalendarCheck, DoorOpen, Route } from 'lucide-react'
 import PageMeta from '../PageMeta'
 import { PageHero, SectionHeading, FeatureGrid, Faq, CtaBand, withIcons } from '../Sections'
-import { MoreTrips } from './TripLanding'
+import { MoreTrips, PackagesBanner } from './TripLanding'
 
 const FEATURE_ICONS = [DoorOpen, Clock, Users, Route, CalendarCheck, Mountain]
 
@@ -22,6 +22,8 @@ export default function HobbitonTransfers() {
           <FeatureGrid items={withIcons(t('hobbiton.features'), FEATURE_ICONS)} cols={3} />
         </div>
       </section>
+
+      <PackagesBanner />
 
       <section className="section-padding bg-slate-50">
         <div className="container-max">

@@ -44,6 +44,24 @@ export function TripLinks({ exclude }) {
   )
 }
 
+/** Pointer to the fixed-price day tour packages (/hobbiton-tours, mirrored from the platform). */
+export function PackagesBanner() {
+  const { t } = useTranslation()
+  return (
+    <section className="section-padding pt-0">
+      <div className="container-max">
+        <div className="max-w-3xl mx-auto rounded-3xl border border-brand-200 bg-brand-50/60 p-8 text-center">
+          <h2 className="text-2xl font-extrabold text-ink mb-3 tracking-tight">{t('dayTrips.packages.title')}</h2>
+          <p className="text-slate-600 leading-relaxed mb-5">{t('dayTrips.packages.text')}</p>
+          <Link to="/hobbiton-tours" className="inline-flex items-center gap-1.5 text-brand font-semibold hover:underline">
+            {t('dayTrips.packages.link')} <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function MoreTrips({ exclude }) {
   const { t } = useTranslation()
   return (
@@ -76,6 +94,8 @@ export default function TripLanding({ trip }) {
           <FeatureGrid items={withIcons(t(`${k}.features`), FEATURE_ICONS)} cols={3} />
         </div>
       </section>
+
+      {trip === 'waitomo-caves' && <PackagesBanner />}
 
       <section className="section-padding bg-slate-50">
         <div className="container-max">

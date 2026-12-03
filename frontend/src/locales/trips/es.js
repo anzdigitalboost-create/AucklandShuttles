@@ -32,6 +32,7 @@ export default {
     ],
     ctaTitle: 'Consulte el precio de su excursión',
   },
+  packages: { title: "Excursiones a Hobbiton a precio fijo", text: "Hobbiton, o Hobbiton con las cuevas de luciérnagas de Waitomo, como paquete cerrado: un mismo precio desde cualquier punto de Auckland, con el conductor esperando durante la visita.", link: "Ver los paquetes de excursión" },
   hobbitonCard: {
     name: 'Hobbiton Movie Set',
     card: 'El set de rodaje cerca de Matamata, ajustado al horario de su visita.',
@@ -81,7 +82,7 @@ export default {
         { title: 'Unas dos horas y media por trayecto', text: 'Waitomo está a unos 195 km al sur de Auckland, pasados Hamilton y Ōtorohanga.' },
         { title: 'Ajustado a su visita', text: 'Las visitas a las cuevas salen a horas fijas. Díganos la suya y planificamos la salida para que llegue con margen.' },
         { title: 'Luciérnagas, caminatas o rafting', text: 'Desde un paseo en barca bajo las luciérnagas hasta el rafting subterráneo, los operadores de las cuevas ofrecen varios tipos de visita. Reserve la que mejor encaje con su grupo.' },
-        { title: 'Combínelo con Hobbiton', text: 'Hobbiton está a poco más de una hora de Waitomo. Visitar ambos en un día es posible saliendo temprano: llámenos y se lo presupuestamos.' },
+        { title: 'Combínelo con Hobbiton', text: 'Hobbiton está a poco más de una hora de Waitomo. Visitar ambos en un día se ofrece como paquete a precio fijo: consulte nuestras excursiones a Hobbiton.' },
         { title: 'Precio por vehículo', text: 'Un precio fijo cubre el vehículo para hasta 11 pasajeros, ideal para familias y grupos.' },
         { title: 'Puerta a puerta', text: 'Recogida en su hotel de Auckland, su casa, el aeropuerto o la terminal de cruceros, y regreso al final del día.' },
       ],
@@ -89,7 +90,7 @@ export default {
       faqs: [
         { q: '¿Están incluidas las entradas a las cuevas?', a: 'No. Nuestro precio cubre solo el transporte privado. Reserve la visita directamente con el operador e indíquenos la hora.' },
         { q: '¿Cuánto dura el día?', a: 'Calcule unas dos horas y media por trayecto más la visita, es decir, unas ocho o nueve horas puerta a puerta desde el centro de Auckland.' },
-        { q: '¿Podemos visitar Waitomo y Hobbiton el mismo día?', a: 'Sí, saliendo temprano. Reserve las dos visitas con unas horas de separación y llame al 022 355 2808 para que revisemos los horarios y le demos presupuesto.' },
+        { q: '¿Podemos visitar Waitomo y Hobbiton el mismo día?', a: 'Sí. Hobbiton con Waitomo se ofrece como excursión de un día a precio fijo, con el conductor esperando en cada parada. Reserve las dos visitas con unas horas de separación y elija una hora de recogida adecuada para la primera.' },
         { q: '¿Cómo reservo un shuttle de Auckland a Waitomo?', a: 'Introduzca su dirección de recogida en Auckland y "Waitomo Glowworm Caves" como destino en la página de reservas, marque ida y vuelta y verá el precio fijo.' },
       ],
       ctaTitle: 'Consulte el precio de su shuttle a Waitomo',

@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Mountain, Car, BadgeDollarSign, Ticket, DoorOpen, Users, Baby } from 'lucide-react'
 import PageMeta from '../PageMeta'
 import { PageHero, SectionHeading, FeatureGrid, Faq, CtaBand, withIcons } from '../Sections'
-import { TripLinks } from './TripLanding'
+import { TripLinks, PackagesBanner } from './TripLanding'
 
 // Icons pair with dayTrips.hub.how by position.
 const HOW_ICONS = [Car, BadgeDollarSign, Ticket, DoorOpen, Users, Baby]
@@ -23,6 +23,8 @@ export default function DayTrips() {
           <TripLinks />
         </div>
       </section>
+
+      <PackagesBanner />
 
       <section className="section-padding bg-slate-50">
         <div className="container-max">

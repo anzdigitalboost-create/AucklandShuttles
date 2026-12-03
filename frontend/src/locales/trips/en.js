@@ -34,6 +34,7 @@ export default {
     ],
     ctaTitle: 'Price Your Day Trip',
   },
+  packages: { title: "Fixed-Price Hobbiton Day Tours", text: "Hobbiton, or Hobbiton with the Waitomo Glowworm Caves, as a set package: one price from anywhere in Auckland, with your driver waiting while you tour.", link: "See the day tour packages" },
   hobbitonCard: {
     name: 'Hobbiton Movie Set',
     card: 'The film set near Matamata, timed to your tour booking.',
@@ -83,7 +84,7 @@ export default {
         { title: 'About two and a half hours each way', text: 'Waitomo is roughly 195 km south of Auckland, past Hamilton and Ōtorohanga.' },
         { title: 'Timed to your cave tour', text: 'Cave tours run at set times. Give us yours and we plan the departure so you arrive with time to spare.' },
         { title: 'Glowworms, walks or rafting', text: 'From a boat ride under the glowworms to black-water rafting, the cave operators run several kinds of tour. Book the one that suits your group.' },
-        { title: 'Combine with Hobbiton', text: 'Hobbiton is a little over an hour from Waitomo. Both in one day is possible with an early start — call us to quote it.' },
+        { title: 'Combine with Hobbiton', text: 'Hobbiton is a little over an hour from Waitomo. Both in one day is offered as a fixed-price package — see our Hobbiton day tours.' },
         { title: 'Priced per vehicle', text: 'One fixed price covers the vehicle for up to 11 passengers, which suits families and groups.' },
         { title: 'Door to door', text: 'Pickup from your Auckland hotel, home, the airport or the cruise terminal, and back again at the end of the day.' },
       ],
@@ -91,7 +92,7 @@ export default {
       faqs: [
         { q: 'Are cave tour tickets included?', a: 'No. Our price covers private transport only. Book your cave tour directly with the operator, then give us the tour time.' },
         { q: 'How long does the day take?', a: 'Allow about two and a half hours each way plus your tour, so around eight to nine hours door to door from central Auckland.' },
-        { q: 'Can we visit Waitomo and Hobbiton on the same day?', a: 'Yes, with an early start. Book the two tours a few hours apart, then call 022 355 2808 so we can check the timing and quote the trip.' },
+        { q: 'Can we visit Waitomo and Hobbiton on the same day?', a: 'Yes. Hobbiton with Waitomo is offered as a fixed-price day tour package, with your driver waiting at each stop. Book the two tours a few hours apart and choose a pickup time that suits the first one.' },
         { q: 'How do I book an Auckland to Waitomo shuttle?', a: 'Enter your Auckland pickup address and "Waitomo Glowworm Caves" as the destination on the booking page, tick return, and you will see the fixed price.' },
       ],
       ctaTitle: 'Price Your Waitomo Shuttle',

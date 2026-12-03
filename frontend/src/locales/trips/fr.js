@@ -32,6 +32,7 @@ export default {
     ],
     ctaTitle: 'Obtenez le prix de votre excursion',
   },
+  packages: { title: "Excursions à Hobbiton à prix fixe", text: "Hobbiton, ou Hobbiton avec les grottes de vers luisants de Waitomo, en forfait : un même prix depuis n’importe où à Auckland, le chauffeur vous attendant pendant la visite.", link: "Voir les forfaits d’excursion" },
   hobbitonCard: {
     name: 'Hobbiton Movie Set',
     card: 'Le plateau de tournage près de Matamata, calé sur l’horaire de votre visite.',
@@ -81,7 +82,7 @@ export default {
         { title: 'Environ deux heures et demie par trajet', text: 'Waitomo se trouve à environ 195 km au sud d’Auckland, après Hamilton et Ōtorohanga.' },
         { title: 'Calé sur votre visite', text: 'Les visites des grottes partent à heures fixes. Donnez-nous la vôtre et nous planifions le départ pour que vous arriviez en avance.' },
         { title: 'Vers luisants, marche ou rafting', text: 'De la promenade en barque sous les vers luisants au rafting souterrain, les exploitants des grottes proposent plusieurs types de visite. Réservez celle qui convient à votre groupe.' },
-        { title: 'À combiner avec Hobbiton', text: 'Hobbiton est à un peu plus d’une heure de Waitomo. Les deux dans la même journée, c’est possible en partant tôt : appelez-nous pour un devis.' },
+        { title: 'À combiner avec Hobbiton', text: 'Hobbiton est à un peu plus d’une heure de Waitomo. Les deux dans la même journée sont proposés en forfait à prix fixe : consultez nos excursions à Hobbiton.' },
         { title: 'Prix par véhicule', text: 'Un prix fixe couvre le véhicule jusqu’à 11 passagers, idéal pour les familles et les groupes.' },
         { title: 'Porte à porte', text: 'Prise en charge à votre hôtel d’Auckland, à votre domicile, à l’aéroport ou au terminal de croisière, et retour en fin de journée.' },
       ],
@@ -89,7 +90,7 @@ export default {
       faqs: [
         { q: 'Les billets pour les grottes sont-ils inclus ?', a: 'Non. Notre prix couvre uniquement le transport privé. Réservez votre visite directement auprès de l’exploitant, puis indiquez-nous l’horaire.' },
         { q: 'Combien de temps dure la journée ?', a: 'Comptez environ deux heures et demie par trajet plus la visite, soit huit à neuf heures de porte à porte depuis le centre d’Auckland.' },
-        { q: 'Peut-on visiter Waitomo et Hobbiton le même jour ?', a: 'Oui, en partant tôt. Réservez les deux visites à quelques heures d’intervalle, puis appelez le 022 355 2808 pour que nous vérifiions les horaires et établissions un devis.' },
+        { q: 'Peut-on visiter Waitomo et Hobbiton le même jour ?', a: 'Oui. Hobbiton avec Waitomo est proposé en excursion à la journée à prix fixe, le chauffeur vous attendant à chaque étape. Réservez les deux visites à quelques heures d’intervalle et choisissez une heure de prise en charge adaptée à la première.' },
         { q: 'Comment réserver une navette d’Auckland à Waitomo ?', a: 'Saisissez votre adresse de prise en charge à Auckland et « Waitomo Glowworm Caves » comme destination sur la page de réservation, cochez aller-retour et le prix fixe s’affiche.' },
       ],
       ctaTitle: 'Obtenez le prix de votre navette pour Waitomo',
