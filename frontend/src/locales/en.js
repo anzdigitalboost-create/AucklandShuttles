@@ -311,8 +311,8 @@ const base = {
     hobbiton: META.hobbiton,
     about: META.about,
     contact: META.contact,
-    terms: { title: "Terms & Conditions", desc: "Booking terms for Auckland Shuttles, operated by Gap Digital: payment, cancellation and refunds, waiting time, luggage and liability." },
-    privacy: { title: "Privacy Policy", desc: "How Auckland Shuttles and its operator Gap Digital collect, use and protect your personal information." },
+    terms: META.terms,
+    privacy: META.privacy,
   },
 }
 

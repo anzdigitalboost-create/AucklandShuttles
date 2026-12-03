@@ -37,6 +37,14 @@ export const META = {
     title: 'About Auckland Shuttles',
     desc: 'Auckland Shuttles is the Auckland airport and private shuttle service operated by Gap Digital — local drivers, modern Toyota Hiace vans and online booking with fixed prices.',
   },
+  terms: {
+    title: 'Terms & Conditions',
+    desc: 'Booking terms for Auckland Shuttles, operated by Gap Digital: payment, cancellation and refunds, waiting time, luggage and liability.',
+  },
+  privacy: {
+    title: 'Privacy Policy',
+    desc: 'How Auckland Shuttles and its operator Gap Digital collect, use and protect your personal information.',
+  },
   contact: {
     title: 'Contact Auckland Shuttles',
     desc: 'Contact Auckland Shuttles on 022 355 2808 or by email. Book online 24/7 for an instant fixed price on any Auckland shuttle.',
@@ -59,8 +67,8 @@ const STATIC_ROUTES = [
   { path: '/pricing', title: extraEn.pricing.metaTitle, desc: extraEn.pricing.metaDesc, titleKey: 'extra.pricing.metaTitle', descKey: 'extra.pricing.metaDesc', priority: 0.6, changefreq: 'monthly' },
   { path: '/about', ...META.about, titleKey: 'meta.about.title', descKey: 'meta.about.desc', priority: 0.5, changefreq: 'yearly' },
   { path: '/contact', ...META.contact, titleKey: 'meta.contact.title', descKey: 'meta.contact.desc', priority: 0.5, changefreq: 'yearly' },
-  { path: '/terms-and-conditions', title: 'Terms & Conditions', desc: 'Booking terms for Auckland Shuttles, operated by Gap Digital: payment, cancellation and refunds, waiting time, luggage and liability.', translated: false, priority: 0.3, changefreq: 'yearly' },
-  { path: '/privacy-policy', title: 'Privacy Policy', desc: 'How Auckland Shuttles and its operator Gap Digital collect, use and protect your personal information.', translated: false, priority: 0.3, changefreq: 'yearly' },
+  { path: '/terms-and-conditions', ...META.terms, translated: false, priority: 0.3, changefreq: 'yearly' },
+  { path: '/privacy-policy', ...META.privacy, translated: false, priority: 0.3, changefreq: 'yearly' },
 ]
 
 const AREA_ROUTES = Object.entries(AREAS).map(([slug, a]) => ({
@@ -84,3 +92,11 @@ const TRIP_ROUTES = TRIPS.map((slug) => ({
 }))
 
 export const ROUTES = [...STATIC_ROUTES, ...AREA_ROUTES, ...TRIP_ROUTES]
+
+// Pages with no language versions: English-only routes plus the Stripe return
+// pages. The language switcher must not reload these (see LanguageSelector).
+export const UNTRANSLATED_PATHS = [
+  ...ROUTES.filter((r) => r.translated === false).map((r) => r.path),
+  '/payment-success',
+  '/payment/success',
+]
