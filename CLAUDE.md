@@ -60,10 +60,14 @@ owner chose not to change it; do not add GTM there without their say-so.
   do not paste their text here (duplicate content hurts all three sites).
 - No invented testimonials, customer counts or ratings. Social proof comes
   only from the live `GoogleReviews` component.
-- Do not state prices. Pricing is live on the booking page. The $15 night
-  surcharge (pickups 11pm–5:59am) and free child seats are platform rules and
-  may be stated; re-check `api/_lib/pricing.js` in the platform repo before
-  changing those lines.
+- Do not state prices. Pricing is live on the booking page. The night
+  surcharge (pickups 11pm–5:59am; $10, $15 or $20 per trip by vehicle size
+  since the platform change of 2026-12-02, written here as "$10 to $20") and
+  free child seats are platform rules and may be stated; re-check
+  `api/_lib/pricing.js` in the platform repo before changing those lines.
+- Cancellation wording (owner, 2026-12-03): cancelling more than 24 hours
+  before pickup refunds the fare but **not the card processing fee**, matching
+  the booking page. Never write "full refund" or "free cancellation".
 - Images: only self-hosted files in `frontend/public/images/` that have been
   visually verified. Never hotlink stock photos from this repo's own pages.
 ## Languages (i18n)
