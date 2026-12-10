@@ -65,6 +65,10 @@ owner chose not to change it; do not add GTM there without their say-so.
   since the platform change of 2026-12-02, written here as "$10 to $20") and
   free child seats are platform rules and may be stated; re-check
   `api/_lib/pricing.js` in the platform repo before changing those lines.
+- Booking rules that may be stated (platform, 2026-12-09): online bookings need
+  at least 24 hours' notice, with shorter notice by phone; a flight number is
+  required for airport trips; luggage counts are required. The home FAQ states
+  the notice rule. Re-check the platform's booking page before changing it.
 - Cancellation wording (owner, 2026-12-03): cancelling more than 24 hours
   before pickup refunds the fare but **not the card processing fee**, matching
   the booking page. Never write "full refund" or "free cancellation".

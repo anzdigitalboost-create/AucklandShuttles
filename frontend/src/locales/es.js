@@ -113,6 +113,7 @@ const base = {
       { q: '¿Cuántas personas caben en un shuttle?', a: 'Hasta 11 pasajeros por vehículo con equipaje. Los grupos más grandes se reparten en varios vehículos: llámenos al 022 355 2808 y lo organizamos.' },
       { q: '¿Puedo cancelar o cambiar una reserva?', a: 'Sí. Las cancelaciones con más de 24 horas de antelación se reembolsan, salvo la comisión de pago con tarjeta. Con menos de 24 horas, contáctenos y haremos lo posible por cambiar la fecha.' },
       { q: '¿Cobran un suplemento por la noche?', a: 'Las recogidas entre las 23:00 y las 5:59 tienen un suplemento nocturno de 10 a 20 NZD según el tamaño del vehículo por trayecto. Está incluido en el precio que ve antes de pagar.' },
+      { q: "¿Con cuánta antelación debo reservar?", a: "Las reservas online requieren al menos 24 horas antes de la recogida. Si necesita un shuttle antes, llame al 022 355 2808 y le diremos qué hay disponible." },
     ],
   },
   airport: {

@@ -124,6 +124,7 @@ const base = {
       { q: 'How many people fit in one shuttle?', a: 'Up to 11 passengers per vehicle with luggage. Larger groups can be split across vehicles — call us on 022 355 2808 and we will arrange it.' },
       { q: 'Can I cancel or change a booking?', a: 'Yes. Cancellations made more than 24 hours before pickup are refunded, less the card processing fee. Inside 24 hours, contact us and we will do what we can to reschedule.' },
       { q: 'Do you charge extra at night?', a: 'Pickups between 11pm and 5:59am carry a night surcharge of $10 to $20 per trip, depending on vehicle size. It is included in the price you see before you pay.' },
+      { q: "How far ahead do I need to book?", a: "Online bookings need at least 24 hours before pickup. If you need a shuttle sooner than that, call 022 355 2808 and we will tell you what is available." },
     ],
   },
   airport: {

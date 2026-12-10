@@ -113,6 +113,7 @@ const base = {
       { q: 'Combien de personnes peuvent monter dans une navette ?', a: "Jusqu'à 11 passagers par véhicule avec bagages. Les groupes plus nombreux sont répartis sur plusieurs véhicules : appelez-nous au 022 355 2808 et nous l'organisons." },
       { q: 'Puis-je annuler ou modifier une réservation ?', a: "Oui. Les annulations effectuées plus de 24 heures avant la prise en charge sont remboursées, hors frais de paiement par carte. À moins de 24 heures, contactez-nous et nous ferons notre possible pour reporter." },
       { q: 'Facturez-vous un supplément la nuit ?', a: "Les prises en charge entre 23 h et 5 h 59 font l'objet d'un supplément de nuit de 10 à 20 NZD selon la taille du véhicule par trajet. Il est inclus dans le prix affiché avant le paiement." },
+      { q: "Combien de temps à l’avance faut-il réserver ?", a: "Les réservations en ligne doivent être faites au moins 24 heures avant la prise en charge. Pour une navette plus tôt, appelez le 022 355 2808 et nous vous dirons ce qui est disponible." },
     ],
   },
   airport: {
