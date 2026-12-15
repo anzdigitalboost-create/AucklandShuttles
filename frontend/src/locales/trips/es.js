@@ -3,6 +3,17 @@ export default {
   footer: 'Excursiones de un día desde Auckland',
   moreTitle: 'Más excursiones de un día desde Auckland',
   allTrips: 'Todas las excursiones',
+  // Shared by every trip page: the sample-day label and the planning links
+  // (paired by position with PLAN_LINKS in TripLanding.jsx).
+  plan: {
+    dayEyebrow: "Un día de ejemplo",
+    linksTitle: "Útil para planificar su viaje",
+    links: [
+      { title: "Cómo se calcula el precio", text: "De qué depende el precio fijo y qué incluye." },
+      { title: "Salida desde el aeropuerto de Auckland", text: "¿Llega primero en avión? Vea cómo funcionan las recogidas en el aeropuerto y el seguimiento de vuelos." },
+      { title: "Salida desde un crucero", text: "Recogidas en las terminales de cruceros de Queens Wharf y Princes Wharf." },
+    ],
+  },
   hub: {
     metaTitle: 'Excursiones privadas de un día desde Auckland con conductor',
     metaDesc: 'Alquile un shuttle privado con conductor desde Auckland para una excursión de un día a Hobbiton, Rotorua, las cuevas de Waitomo o Matakana. Vehículo propio para hasta 11 pasajeros, un precio fijo por vehículo.',
@@ -58,12 +69,22 @@ export default {
         { title: 'Precio por vehículo', text: 'El precio es por vehículo, no por asiento. Depende de la distancia y del tamaño del grupo, y se muestra antes de pagar.' },
         { title: 'Puerta a puerta', text: 'Recogida en su hotel de Auckland, su casa, el aeropuerto o la terminal de cruceros, y llegada a su dirección en Rotorua.' },
       ],
+      dayTitle: "Cómo es una excursión de un día a Rotorua",
+      day: [
+        { title: "Salida temprano de Auckland", text: "Saliendo sobre las 7:00 llegará a Rotorua a media mañana." },
+        { title: "Un parque geotérmico antes de comer", text: "Calcule de dos a tres horas para el parque que haya reservado. Su conductor le deja en la entrada." },
+        { title: "Almuerzo junto al lago", text: "El centro, la orilla del lago y los Government Gardens están a poca distancia a pie entre sí." },
+        { title: "De vuelta en Auckland al anochecer", text: "Saliendo sobre las 16:00 estará de vuelta sobre las 19:00, si el tráfico lo permite." },
+      ],
+      dayNote: "Es un ejemplo, no un tour cerrado. Para un día con más de una parada en Rotorua, llame al 022 355 2808 y le damos presupuesto.",
       faqTitle: 'Preguntas frecuentes: shuttle a Rotorua',
       faqs: [
         { q: '¿Se puede visitar Rotorua en el día desde Auckland?', a: 'Sí, pero es un día largo: unas tres horas por trayecto más el tiempo allí, así que calcule de once a doce horas. Pasar la noche resulta más relajado.' },
         { q: '¿Están incluidas las entradas?', a: 'No. Nuestro precio cubre solo el transporte privado. Reserve directamente los parques geotérmicos, las veladas culturales y los spas, e indíquenos los horarios.' },
         { q: '¿Pueden dejarnos en Rotorua y recogernos unos días después?', a: 'Sí. Reserve cada trayecto como un viaje independiente, o llame al 022 355 2808 y organizamos los dos a la vez.' },
         { q: '¿Cómo reservo un shuttle de Auckland a Rotorua?', a: 'Introduzca su dirección de recogida en Auckland y su destino en Rotorua en la página de reservas. Marque ida y vuelta si regresa el mismo día y verá el precio fijo.' },
+        { q: "¿Pueden recogernos en el aeropuerto de Auckland o en un crucero e ir directamente a Rotorua?", a: "Sí. Indique el aeropuerto de Auckland o la terminal de cruceros como dirección de recogida. Para una recogida en el aeropuerto necesitamos su número de vuelo para seguir el vuelo." },
+        { q: "¿Con cuánta antelación conviene reservar un traslado a Rotorua?", a: "La reserva en línea se cierra 24 horas antes de la recogida. Para un viaje largo como este, es mejor reservar con unos días de antelación. Con menos de 24 horas, llame al 022 355 2808." },
       ],
       ctaTitle: 'Consulte el precio de su shuttle a Rotorua',
     },
@@ -86,12 +107,22 @@ export default {
         { title: 'Precio por vehículo', text: 'Un precio fijo cubre el vehículo para hasta 11 pasajeros, ideal para familias y grupos.' },
         { title: 'Puerta a puerta', text: 'Recogida en su hotel de Auckland, su casa, el aeropuerto o la terminal de cruceros, y regreso al final del día.' },
       ],
+      dayTitle: "Cómo es una excursión de un día a Waitomo",
+      day: [
+        { title: "Salida de Auckland sobre las 8:00", text: "Así llegará a Waitomo sobre las 10:30." },
+        { title: "Visita a la cueva a media mañana", text: "Reserve una visita que empiece al menos media hora después de su llegada prevista, para no perder el turno si la autopista va lenta." },
+        { title: "Almuerzo cerca", text: "Hay cafeterías en el pueblo de Waitomo y en Ōtorohanga, a unos 15 minutos de vuelta por la carretera." },
+        { title: "En casa a media tarde", text: "Saliendo sobre las 14:00 estará de vuelta en Auckland sobre las 16:30, si el tráfico lo permite." },
+      ],
+      dayNote: "Es un ejemplo, no un tour cerrado. Díganos la hora de su visita a la cueva y planificamos la recogida en función de ella.",
       faqTitle: 'Preguntas frecuentes: shuttle a Waitomo',
       faqs: [
         { q: '¿Están incluidas las entradas a las cuevas?', a: 'No. Nuestro precio cubre solo el transporte privado. Reserve la visita directamente con el operador e indíquenos la hora.' },
         { q: '¿Cuánto dura el día?', a: 'Calcule unas dos horas y media por trayecto más la visita, es decir, unas ocho o nueve horas puerta a puerta desde el centro de Auckland.' },
         { q: '¿Podemos visitar Waitomo y Hobbiton el mismo día?', a: 'Sí. Hobbiton con Waitomo se ofrece como excursión de un día a precio fijo, con el conductor esperando en cada parada. Reserve las dos visitas con unas horas de separación y elija una hora de recogida adecuada para la primera.' },
         { q: '¿Cómo reservo un shuttle de Auckland a Waitomo?', a: 'Introduzca su dirección de recogida en Auckland y "Waitomo Glowworm Caves" como destino en la página de reservas, marque ida y vuelta y verá el precio fijo.' },
+        { q: "¿Pueden recogernos en el aeropuerto de Auckland e ir directamente a Waitomo?", a: "Sí. Indique el aeropuerto de Auckland como dirección de recogida y denos su número de vuelo. Deje un buen margen entre el aterrizaje y la visita a la cueva." },
+        { q: "¿Con cuánta antelación conviene reservar un traslado a Waitomo?", a: "La reserva en línea se cierra 24 horas antes de la recogida. En verano las visitas a las cuevas se llenan, así que reserve primero la visita y después el traslado. Con menos de 24 horas, llame al 022 355 2808." },
       ],
       ctaTitle: 'Consulte el precio de su shuttle a Waitomo',
     },

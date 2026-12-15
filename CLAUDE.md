@@ -135,6 +135,10 @@ components contain no hard-coded copy, they call `t('section.key')`.
   list in `frontend/src/data/trips.js` plus `locales/trips/<lang>.js`. They
   describe private transport only: no tickets, no guiding, no prices. Only add
   a destination the business actually drives to.
+  A trip may carry an optional sample day (`dayTitle`, `day`, `dayNote`;
+  Rotorua and Waitomo do). It is an example timetable, not a package: keep the
+  "example" note. `dayTrips.plan` holds the planning links shown on every trip
+  page, paired by position with `PLAN_LINKS` in `TripLanding.jsx`.
 - `/pricing` explains how the fixed price is worked out. It states no fares.
   Re-check `api/_lib/pricing.js` in the platform repo before changing it.
 - `npm run build` runs three steps: the client build, a server build of

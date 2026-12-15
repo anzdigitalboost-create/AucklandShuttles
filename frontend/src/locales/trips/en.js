@@ -5,6 +5,17 @@ export default {
   footer: 'Day Trips from Auckland',
   moreTitle: 'More Day Trips from Auckland',
   allTrips: 'All day trips',
+  // Shared by every trip page: the sample-day label and the planning links
+  // (paired by position with PLAN_LINKS in TripLanding.jsx).
+  plan: {
+    dayEyebrow: "A sample day",
+    linksTitle: "Useful for Planning Your Trip",
+    links: [
+      { title: "How the price works", text: "What the fixed price depends on and what it includes." },
+      { title: "Starting at Auckland Airport", text: "Landing first? See how airport pickups and flight tracking work." },
+      { title: "Starting from a cruise ship", text: "Pickups from the cruise terminals at Queens Wharf and Princes Wharf." },
+    ],
+  },
   hub: {
     metaTitle: 'Private Day Trips & Tour Charter from Auckland',
     metaDesc: 'Charter a private shuttle and driver from Auckland for a day trip to Hobbiton, Rotorua, Waitomo Caves or Matakana. Your own vehicle for up to 11 passengers, one fixed price per vehicle.',
@@ -60,12 +71,22 @@ export default {
         { title: 'Priced per vehicle', text: 'The price is for the vehicle, not per seat. It depends on distance and group size, and is shown before you pay.' },
         { title: 'Door to door', text: 'Pickup from your Auckland hotel, home, the airport or the cruise terminal, and drop-off at your Rotorua address.' },
       ],
+      dayTitle: "What a Rotorua Day Trip Looks Like",
+      day: [
+        { title: "Leave Auckland early", text: "A start at about 7am puts you in Rotorua by mid-morning." },
+        { title: "A geothermal park before lunch", text: "Allow two to three hours for the park you have booked. Your driver drops you at the gate." },
+        { title: "Lunch by the lake", text: "The town centre, the lakefront and the Government Gardens are a short walk from each other." },
+        { title: "Back in Auckland by evening", text: "Leaving at about 4pm gets you back at about 7pm, traffic allowing." },
+      ],
+      dayNote: "This is an example, not a set tour. For a day with more than one stop in Rotorua, call 022 355 2808 for a quote.",
       faqTitle: 'Rotorua Shuttle FAQs',
       faqs: [
         { q: 'Can Rotorua be done as a day trip from Auckland?', a: 'Yes, but it is a long day: about three hours each way plus your time there, so allow eleven to twelve hours. Staying overnight is more relaxed.' },
         { q: 'Are entry tickets included?', a: 'No. Our price covers private transport only. Book geothermal parks, cultural evenings and spas directly, then give us the times.' },
         { q: 'Can you drop us in Rotorua and pick us up later in the week?', a: 'Yes. Book each direction as its own trip, or call 022 355 2808 and we will arrange both together.' },
         { q: 'How do I book an Auckland to Rotorua shuttle?', a: 'Enter your Auckland pickup address and your Rotorua destination on the booking page. Tick return for a same-day trip and you will see the fixed price.' },
+        { q: "Can you pick us up from Auckland Airport or a cruise ship and drive straight to Rotorua?", a: "Yes. Enter Auckland Airport or the cruise terminal as the pickup address. For an airport pickup we need your flight number so we can track the flight." },
+        { q: "How far ahead should we book a Rotorua shuttle?", a: "Online booking closes 24 hours before pickup. For a long trip like this, a few days ahead is better. Inside 24 hours, call 022 355 2808." },
       ],
       ctaTitle: 'Price Your Rotorua Shuttle',
     },
@@ -88,12 +109,22 @@ export default {
         { title: 'Priced per vehicle', text: 'One fixed price covers the vehicle for up to 11 passengers, which suits families and groups.' },
         { title: 'Door to door', text: 'Pickup from your Auckland hotel, home, the airport or the cruise terminal, and back again at the end of the day.' },
       ],
+      dayTitle: "What a Waitomo Day Trip Looks Like",
+      day: [
+        { title: "Leave Auckland at about 8am", text: "That puts you in Waitomo at about 10:30am." },
+        { title: "Cave tour late morning", text: "Book a tour that starts at least half an hour after you expect to arrive, so a slow motorway does not cost you the slot." },
+        { title: "Lunch nearby", text: "There are cafés in Waitomo village and in Ōtorohanga, about 15 minutes back up the road." },
+        { title: "Home by late afternoon", text: "Leaving at about 2pm gets you back to Auckland at about 4:30pm, traffic allowing." },
+      ],
+      dayNote: "This is an example, not a set tour. Tell us your cave tour time and we plan the pickup around it.",
       faqTitle: 'Waitomo Shuttle FAQs',
       faqs: [
         { q: 'Are cave tour tickets included?', a: 'No. Our price covers private transport only. Book your cave tour directly with the operator, then give us the tour time.' },
         { q: 'How long does the day take?', a: 'Allow about two and a half hours each way plus your tour, so around eight to nine hours door to door from central Auckland.' },
         { q: 'Can we visit Waitomo and Hobbiton on the same day?', a: 'Yes. Hobbiton with Waitomo is offered as a fixed-price day tour package, with your driver waiting at each stop. Book the two tours a few hours apart and choose a pickup time that suits the first one.' },
         { q: 'How do I book an Auckland to Waitomo shuttle?', a: 'Enter your Auckland pickup address and "Waitomo Glowworm Caves" as the destination on the booking page, tick return, and you will see the fixed price.' },
+        { q: "Can you collect us from Auckland Airport and drive straight to Waitomo?", a: "Yes. Enter Auckland Airport as the pickup address and give us your flight number. Leave a good margin between landing and your cave tour." },
+        { q: "How far ahead should we book a Waitomo shuttle?", a: "Online booking closes 24 hours before pickup. Cave tours fill up in summer, so book the tour first, then the shuttle. Inside 24 hours, call 022 355 2808." },
       ],
       ctaTitle: 'Price Your Waitomo Shuttle',
     },

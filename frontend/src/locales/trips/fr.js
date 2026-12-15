@@ -3,6 +3,17 @@ export default {
   footer: 'Excursions à la journée depuis Auckland',
   moreTitle: 'Autres excursions à la journée depuis Auckland',
   allTrips: 'Toutes les excursions',
+  // Shared by every trip page: the sample-day label and the planning links
+  // (paired by position with PLAN_LINKS in TripLanding.jsx).
+  plan: {
+    dayEyebrow: "Exemple de journée",
+    linksTitle: "Utile pour préparer votre sortie",
+    links: [
+      { title: "Comment le prix est calculé", text: "De quoi dépend le prix fixe et ce qu'il comprend." },
+      { title: "Départ de l'aéroport d'Auckland", text: "Vous arrivez d'abord en avion ? Voyez comment se passent la prise en charge à l'aéroport et le suivi des vols." },
+      { title: "Départ d'un bateau de croisière", text: "Prises en charge aux terminaux de croisière de Queens Wharf et Princes Wharf." },
+    ],
+  },
   hub: {
     metaTitle: 'Excursions privées à la journée depuis Auckland avec chauffeur',
     metaDesc: 'Réservez une navette privée avec chauffeur au départ d’Auckland pour une excursion à la journée à Hobbiton, Rotorua, aux grottes de Waitomo ou à Matakana. Véhicule privatif jusqu’à 11 passagers, un prix fixe par véhicule.',
@@ -58,12 +69,22 @@ export default {
         { title: 'Prix par véhicule', text: 'Le prix s’entend pour le véhicule, pas par siège. Il dépend de la distance et de la taille du groupe, et s’affiche avant le paiement.' },
         { title: 'Porte à porte', text: 'Prise en charge à votre hôtel d’Auckland, à votre domicile, à l’aéroport ou au terminal de croisière, et dépose à votre adresse à Rotorua.' },
       ],
+      dayTitle: "À quoi ressemble une journée à Rotorua",
+      day: [
+        { title: "Départ matinal d'Auckland", text: "En partant vers 7 h, vous arrivez à Rotorua en milieu de matinée." },
+        { title: "Un parc géothermique avant le déjeuner", text: "Comptez deux à trois heures pour le parc que vous avez réservé. Votre chauffeur vous dépose à l'entrée." },
+        { title: "Déjeuner au bord du lac", text: "Le centre-ville, le bord du lac et les Government Gardens sont à quelques minutes à pied les uns des autres." },
+        { title: "Retour à Auckland en soirée", text: "En repartant vers 16 h, vous êtes de retour vers 19 h, si la circulation le permet." },
+      ],
+      dayNote: "C'est un exemple, pas un circuit établi. Pour une journée avec plusieurs arrêts à Rotorua, appelez le 022 355 2808 pour un devis.",
       faqTitle: 'Questions fréquentes : navette pour Rotorua',
       faqs: [
         { q: 'Peut-on visiter Rotorua dans la journée depuis Auckland ?', a: 'Oui, mais la journée est longue : environ trois heures par trajet plus le temps sur place, soit onze à douze heures au total. Passer une nuit sur place est plus confortable.' },
         { q: 'Les billets d’entrée sont-ils inclus ?', a: 'Non. Notre prix couvre uniquement le transport privé. Réservez directement les parcs géothermiques, les soirées culturelles et les spas, puis indiquez-nous les horaires.' },
         { q: 'Pouvez-vous nous déposer à Rotorua et revenir nous chercher plus tard dans la semaine ?', a: 'Oui. Réservez chaque trajet séparément, ou appelez le 022 355 2808 et nous organisons les deux ensemble.' },
         { q: 'Comment réserver une navette d’Auckland à Rotorua ?', a: 'Saisissez votre adresse de prise en charge à Auckland et votre destination à Rotorua sur la page de réservation. Cochez aller-retour pour un retour le jour même et le prix fixe s’affiche.' },
+        { q: "Pouvez-vous nous prendre à l'aéroport d'Auckland ou à un bateau de croisière et rouler directement jusqu'à Rotorua ?", a: "Oui. Indiquez l'aéroport d'Auckland ou le terminal de croisière comme adresse de prise en charge. Pour une prise en charge à l'aéroport, il nous faut votre numéro de vol afin de suivre le vol." },
+        { q: "Combien de temps à l'avance faut-il réserver une navette pour Rotorua ?", a: "La réservation en ligne ferme 24 heures avant la prise en charge. Pour un long trajet comme celui-ci, mieux vaut réserver quelques jours à l'avance. À moins de 24 heures, appelez le 022 355 2808." },
       ],
       ctaTitle: 'Obtenez le prix de votre navette pour Rotorua',
     },
@@ -86,12 +107,22 @@ export default {
         { title: 'Prix par véhicule', text: 'Un prix fixe couvre le véhicule jusqu’à 11 passagers, idéal pour les familles et les groupes.' },
         { title: 'Porte à porte', text: 'Prise en charge à votre hôtel d’Auckland, à votre domicile, à l’aéroport ou au terminal de croisière, et retour en fin de journée.' },
       ],
+      dayTitle: "À quoi ressemble une journée à Waitomo",
+      day: [
+        { title: "Départ d'Auckland vers 8 h", text: "Vous arrivez ainsi à Waitomo vers 10 h 30." },
+        { title: "Visite de la grotte en fin de matinée", text: "Réservez une visite qui commence au moins une demi-heure après votre arrivée prévue : un ralentissement sur l'autoroute ne vous fera pas manquer le créneau." },
+        { title: "Déjeuner à proximité", text: "Il y a des cafés au village de Waitomo et à Ōtorohanga, à environ 15 minutes en revenant sur la route." },
+        { title: "Retour en fin d'après-midi", text: "En repartant vers 14 h, vous êtes de retour à Auckland vers 16 h 30, si la circulation le permet." },
+      ],
+      dayNote: "C'est un exemple, pas un circuit établi. Indiquez-nous l'heure de votre visite de la grotte et nous organisons la prise en charge en fonction.",
       faqTitle: 'Questions fréquentes : navette pour Waitomo',
       faqs: [
         { q: 'Les billets pour les grottes sont-ils inclus ?', a: 'Non. Notre prix couvre uniquement le transport privé. Réservez votre visite directement auprès de l’exploitant, puis indiquez-nous l’horaire.' },
         { q: 'Combien de temps dure la journée ?', a: 'Comptez environ deux heures et demie par trajet plus la visite, soit huit à neuf heures de porte à porte depuis le centre d’Auckland.' },
         { q: 'Peut-on visiter Waitomo et Hobbiton le même jour ?', a: 'Oui. Hobbiton avec Waitomo est proposé en excursion à la journée à prix fixe, le chauffeur vous attendant à chaque étape. Réservez les deux visites à quelques heures d’intervalle et choisissez une heure de prise en charge adaptée à la première.' },
         { q: 'Comment réserver une navette d’Auckland à Waitomo ?', a: 'Saisissez votre adresse de prise en charge à Auckland et « Waitomo Glowworm Caves » comme destination sur la page de réservation, cochez aller-retour et le prix fixe s’affiche.' },
+        { q: "Pouvez-vous nous prendre à l'aéroport d'Auckland et rouler directement jusqu'à Waitomo ?", a: "Oui. Indiquez l'aéroport d'Auckland comme adresse de prise en charge et donnez-nous votre numéro de vol. Prévoyez une bonne marge entre l'atterrissage et la visite de la grotte." },
+        { q: "Combien de temps à l'avance faut-il réserver une navette pour Waitomo ?", a: "La réservation en ligne ferme 24 heures avant la prise en charge. En été, les visites des grottes affichent vite complet : réservez d'abord la visite, puis la navette. À moins de 24 heures, appelez le 022 355 2808." },
       ],
       ctaTitle: 'Obtenez le prix de votre navette pour Waitomo',
     },

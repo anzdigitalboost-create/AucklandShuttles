@@ -198,7 +198,7 @@ const base = {
   areas: {
     'auckland-cbd': {
       name: '奥克兰市中心', short: '市中心',
-      seoTitle: '奥克兰市中心机场接送 — 市区到机场，门到门',
+      seoTitle: '奥克兰市中心机场接送 — 酒店公寓门到门',
       seoDesc: '奥克兰市中心与奥克兰机场之间的私人接送。市中心、Viaduct、Britomart、Parnell 和 Ponsonby 的酒店及公寓均可上车。固定价格，24小时服务，在线预订。',
       intro: '住在市区？接送车到酒店大堂、公寓门口或办公室接您，直达航站楼 — 不停靠接其他乘客，也不用拖着行李去公交站。',
       points: [
@@ -209,7 +209,7 @@ const base = {
     },
     'north-shore': {
       name: '北岸', short: '北岸',
-      seoTitle: '北岸机场接送 — Takapuna、Albany、Devonport 至奥克兰机场',
+      seoTitle: '北岸机场接送 — Takapuna、Albany、Devonport',
       seoDesc: '从北岸到奥克兰机场的私人接送。Takapuna、Albany、Devonport、Browns Bay、Glenfield 和 Birkenhead 门到门上车。固定价格，航班追踪，在线预订。',
       intro: '带着行李过海港大桥，正是预订接送车最值得的时候。一辆车，一个固定价格，从北岸的家门口直达航站楼。',
       points: [
@@ -348,12 +348,12 @@ const base = {
   },
   legal: { notice: '本页面目前仅提供英文版本。' },
   meta: {
-    siteTitle: 'Auckland Shuttles — 奥克兰机场接送与私人包车服务',
-    home: { desc: '往返奥克兰机场的接送服务。覆盖奥克兰全区的私人门到门接送，24小时服务，固定价格，含航班追踪。60秒在线预订。' },
-    airport: { title: '奥克兰机场接送 — 私人门到门接送', desc: '往返奥克兰机场与奥克兰任何地址的私人接送。专车专用、不拼车，含航班追踪和免费儿童座椅，一口价。24小时在线预订。' },
-    services: { title: '奥克兰接送服务 — 机场、私人、邮轮与团体', desc: '奥克兰接送服务：机场接送、点对点私人包车、邮轮码头接送、霍比特村一日游接送，以及每车最多11人的团体用车。' },
-    cruise: { title: '奥克兰邮轮码头接送 — 码头至机场', desc: '往返奥克兰邮轮码头、奥克兰机场和市区酒店的私人接送。可载11人的大行李空间面包车，固定价格，在线预订。' },
-    hobbiton: { title: '奥克兰至霍比特村接送 — 私人一日往返', desc: '从奥克兰往返玛塔玛塔霍比特村电影拍摄地的私人接送。专属车辆、自定时间，每车最多11人，一个固定价格。' },
+    siteTitle: '奥克兰机场接送机与私人包车 — Auckland Shuttles',
+    home: { desc: '奥克兰机场接机、送机和私人包车。门到门专车，不拼车，24小时服务，付款前显示固定价格，含航班追踪。在线预订。' },
+    airport: { title: '奥克兰机场接机送机 — 私人专车门到门', desc: '奥克兰机场接机、送机专车，往返奥克兰任何地址。不拼车，含航班追踪和免费儿童座椅，付款前显示固定价格。24小时在线预订。' },
+    services: { title: '奥克兰包车与接送服务 — 机场、邮轮、团体', desc: '奥克兰接送服务：机场接送、点对点私人包车、邮轮码头接送、霍比特村一日游接送，以及每车最多11人的团体用车。' },
+    cruise: { title: '奥克兰邮轮码头接送 — 到机场或酒店', desc: '往返奥克兰邮轮码头、奥克兰机场和市区酒店的私人接送。可载11人的大行李空间面包车，固定价格，在线预订。' },
+    hobbiton: { title: '奥克兰到霍比特村包车 — 私人往返接送', desc: '从奥克兰包车往返玛塔玛塔的霍比特村（Hobbiton）电影拍摄地。专属车辆、时间自定，每车最多11人，按车一口价。' },
     about: { title: '关于 Auckland Shuttles', desc: 'Auckland Shuttles 是由 Gap Digital 运营的奥克兰机场及私人接送服务 — 本地司机、新款丰田 Hiace 面包车，固定价格在线预订。' },
     contact: { title: '联系 Auckland Shuttles', desc: '致电 022 355 2808 或发送邮件联系 Auckland Shuttles。24小时在线预订，任何奥克兰接送均可即时获得固定价格。' },
     terms: { title: "条款与条件", desc: "由 Gap Digital 运营的 Auckland Shuttles 预订条款：付款、取消与退款、等候时间、行李及责任。" },
