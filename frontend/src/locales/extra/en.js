@@ -15,6 +15,28 @@ export default {
     doorTitle: 'A Door-to-Door Airport Shuttle, Both Ways',
     doorText: 'Door to door means exactly that: from your front door to the terminal door, or from arrivals to your front door, in one vehicle. No shared pickups on the way, no bus stop and no car park transfer.',
     priceLink: 'See how the price is worked out',
+    howEyebrow: "How it works",
+    howTitle: "Booking an Auckland Airport Shuttle",
+    how: [
+      { title: "Enter your trip", text: "Your address, the terminal, the date and time, and how many are travelling. Add your flight number." },
+      { title: "See the fixed price", text: "The price for the whole vehicle is shown before you pay by card." },
+      { title: "We follow your flight", text: "For arrivals we track the flight, so your driver is there when you land, early or late." },
+      { title: "Door to door", text: "One vehicle between your address and the terminal, with no other passengers on board." },
+    ],
+    compareEyebrow: "Your options",
+    compareTitle: "Airport Shuttle, Taxi or Bus?",
+    compareText: "There are several ways to travel between Auckland Airport and the city. This is how a private shuttle differs.",
+    compare: [
+      { title: "Shared shuttle", text: "Sold by the seat and shared with other travellers, so it calls at other addresses. Ours is booked for your group only and goes direct." },
+      { title: "Taxi or rideshare", text: "Priced on the day, by meter or by app. Our price is fixed when you book, and a van carries up to 11 people with their bags." },
+      { title: "Bus and train", text: "These run to a timetable between set stops, so you make your own way at each end. We go from your door to the terminal door." },
+    ],
+    moreFaqs: [
+      { q: "How much is a shuttle from Auckland Airport to the city?", a: "It depends on your address and the size of your group. Enter the trip on the booking page to see the fixed price for the whole vehicle before you pay." },
+      { q: "Do I need to book an airport shuttle in advance?", a: "Yes. Online booking closes 24 hours before pickup. For a pickup sooner than that, call 022 355 2808." },
+      { q: "What flight details do you need?", a: "Your flight number. It is required for airport trips, so we can track the flight and time the pickup around it." },
+      { q: "How many passengers and bags can you take?", a: "Up to 11 passengers in one van. Tell us the number of bags when you book, and a luggage trailer is added when needed." },
+    ],
   },
   hobbitonFaqs: [
     { q: 'Is there a bus from Auckland to Hobbiton?', a: 'Coach day tours run from Auckland on fixed timetables, with seats sold per person. A private shuttle is priced per vehicle and leaves when you choose, which suits families and groups travelling together.' },
