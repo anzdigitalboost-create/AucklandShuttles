@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Plane, PlaneLanding, PlaneTakeoff, Clock, Users, Baby, Luggage, CreditCard, Check, ArrowRight, MapPin } from 'lucide-react'
+import { Plane, PlaneLanding, PlaneTakeoff, Clock, Users, Baby, Luggage, CreditCard, Check, ArrowRight, MapPin, Bus, CarTaxiFront, TrainFront } from 'lucide-react'
 import PageMeta from '../PageMeta'
 import { PageHero, SectionHeading, FeatureGrid, Faq, CtaBand, withIcons } from '../Sections'
 import { AREAS } from '../../data/areas'
 
 const INCLUDED_ICONS = [Users, Plane, Clock, Baby, Luggage, CreditCard]
+const COMPARE_ICONS = [Bus, CarTaxiFront, TrainFront]
 
 export default function AirportShuttle() {
   const { t } = useTranslation()
@@ -58,11 +59,37 @@ export default function AirportShuttle() {
         </div>
       </section>
 
+      {/* ── HOW IT WORKS ────────────────────────────────────── */}
+      <section className="section-padding pt-0">
+        <div className="container-max">
+          <SectionHeading eyebrow={t('extra.airport.howEyebrow')} title={t('extra.airport.howTitle')} />
+          <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {t('extra.airport.how').map(({ title, text }, i) => (
+              <li key={title} className="rounded-2xl p-6 border border-slate-200">
+                <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-brand text-white font-bold mb-4">{i + 1}</span>
+                <h3 className="font-bold text-ink mb-2">{title}</h3>
+                <p className="text-slate-600 text-[15px] leading-relaxed">{text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* ── INCLUDED ────────────────────────────────────────── */}
       <section className="section-padding bg-slate-50">
         <div className="container-max">
           <SectionHeading eyebrow={t('airport.includedEyebrow')} title={t('airport.includedTitle')} />
           <FeatureGrid items={withIcons(t('airport.included'), INCLUDED_ICONS)} cols={3} />
+        </div>
+      </section>
+
+      {/* ── SHUTTLE, TAXI OR BUS ────────────────────────────── */}
+      <section className="section-padding pb-0">
+        <div className="container-max">
+          <SectionHeading eyebrow={t('extra.airport.compareEyebrow')} title={t('extra.airport.compareTitle')}>
+            {t('extra.airport.compareText')}
+          </SectionHeading>
+          <FeatureGrid items={withIcons(t('extra.airport.compare'), COMPARE_ICONS)} cols={3} />
         </div>
       </section>
 
@@ -96,7 +123,7 @@ export default function AirportShuttle() {
       <section className="section-padding bg-slate-50">
         <div className="container-max">
           <SectionHeading eyebrow={t('common.questions')} title={t('airport.faqTitle')} />
-          <Faq items={t('airport.faqs')} />
+          <Faq items={[...t('airport.faqs'), ...t('extra.airport.moreFaqs')]} />
         </div>
       </section>
 

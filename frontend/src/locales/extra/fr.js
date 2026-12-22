@@ -37,6 +37,28 @@ export default {
     doorTitle: 'Une navette aéroport porte à porte, à l’aller comme au retour',
     doorText: 'Porte à porte, cela veut dire exactement cela : de votre porte à celle du terminal, ou des arrivées à votre porte, dans un seul véhicule. Aucun autre passager pris en route, pas d’arrêt de bus ni de transfert depuis un parking.',
     priceLink: 'Voir comment le prix est calculé',
+    howEyebrow: "Comment ça marche",
+    howTitle: "Réserver une navette pour l'aéroport d'Auckland",
+    how: [
+      { title: "Saisissez votre trajet", text: "Votre adresse, le terminal, la date et l'heure, et le nombre de voyageurs. Ajoutez votre numéro de vol." },
+      { title: "Consultez le prix fixe", text: "Le prix pour le véhicule entier s'affiche avant le paiement par carte." },
+      { title: "Nous suivons votre vol", text: "À l'arrivée, nous suivons le vol : votre chauffeur est là quand vous atterrissez, en avance comme en retard." },
+      { title: "De porte à porte", text: "Un seul véhicule entre votre adresse et le terminal, sans autres passagers à bord." },
+    ],
+    compareEyebrow: "Vos options",
+    compareTitle: "Navette, taxi ou bus pour l'aéroport ?",
+    compareText: "Il existe plusieurs façons de circuler entre l'aéroport d'Auckland et la ville. Voici ce qui distingue une navette privée.",
+    compare: [
+      { title: "Navette partagée", text: "Vendue à la place et partagée avec d'autres voyageurs, elle passe donc par d'autres adresses. La nôtre est réservée à votre groupe et va directement." },
+      { title: "Taxi ou VTC", text: "Le prix est fixé le jour même, au compteur ou par l'application. Le nôtre est arrêté à la réservation, et un van transporte jusqu'à 11 personnes avec leurs bagages." },
+      { title: "Bus et train", text: "Ils circulent selon un horaire entre des arrêts fixes : à vous de gérer le trajet à chaque extrémité. Nous allons de votre porte à la porte du terminal." },
+    ],
+    moreFaqs: [
+      { q: "Combien coûte une navette de l'aéroport d'Auckland au centre-ville ?", a: "Cela dépend de votre adresse et de la taille du groupe. Saisissez le trajet sur la page de réservation pour voir le prix fixe du véhicule entier avant de payer." },
+      { q: "Faut-il réserver la navette aéroport à l'avance ?", a: "Oui. La réservation en ligne ferme 24 heures avant la prise en charge. Pour une prise en charge plus proche, appelez le 022 355 2808." },
+      { q: "De quelles informations de vol avez-vous besoin ?", a: "Votre numéro de vol. Il est obligatoire pour les trajets aéroport : il nous permet de suivre le vol et de caler la prise en charge." },
+      { q: "Combien de passagers et de bagages pouvez-vous prendre ?", a: "Jusqu'à 11 passagers dans un van. Indiquez le nombre de bagages lors de la réservation ; une remorque à bagages est ajoutée si nécessaire." },
+    ],
   },
   hobbitonFaqs: [
     { q: 'Existe-t-il un bus d’Auckland à Hobbiton ?', a: 'Des excursions à la journée en autocar partent d’Auckland à horaires fixes, avec des places vendues par personne. Une navette privée est facturée par véhicule et part quand vous le décidez, ce qui convient aux familles et aux groupes qui voyagent ensemble.' },

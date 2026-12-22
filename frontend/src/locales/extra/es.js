@@ -37,6 +37,28 @@ export default {
     doorTitle: 'Shuttle al aeropuerto puerta a puerta, ida y vuelta',
     doorText: 'Puerta a puerta significa exactamente eso: de la puerta de su casa a la puerta de la terminal, o de llegadas a la puerta de su casa, en un solo vehículo. Sin recoger a otros pasajeros por el camino, sin parada de autobús y sin traslado desde un aparcamiento.',
     priceLink: 'Vea cómo se calcula el precio',
+    howEyebrow: "Cómo funciona",
+    howTitle: "Cómo reservar un traslado al aeropuerto de Auckland",
+    how: [
+      { title: "Indique su trayecto", text: "Su dirección, la terminal, la fecha y la hora, y cuántas personas viajan. Añada su número de vuelo." },
+      { title: "Vea el precio fijo", text: "El precio de todo el vehículo se muestra antes de pagar con tarjeta." },
+      { title: "Seguimos su vuelo", text: "En las llegadas hacemos seguimiento del vuelo, así que su conductor estará allí cuando aterrice, antes o después de lo previsto." },
+      { title: "Puerta a puerta", text: "Un solo vehículo entre su dirección y la terminal, sin otros pasajeros a bordo." },
+    ],
+    compareEyebrow: "Sus opciones",
+    compareTitle: "¿Shuttle, taxi o autobús al aeropuerto?",
+    compareText: "Hay varias formas de ir entre el aeropuerto de Auckland y la ciudad. Así se diferencia un shuttle privado.",
+    compare: [
+      { title: "Shuttle compartido", text: "Se vende por asiento y se comparte con otros viajeros, así que pasa por otras direcciones. El nuestro se reserva solo para su grupo y va directo." },
+      { title: "Taxi o VTC", text: "El precio se fija ese día, por taxímetro o por la aplicación. El nuestro queda fijado al reservar, y una furgoneta lleva hasta 11 personas con su equipaje." },
+      { title: "Autobús y tren", text: "Circulan con horario entre paradas fijas, así que usted resuelve el trayecto en cada extremo. Nosotros vamos de su puerta a la puerta de la terminal." },
+    ],
+    moreFaqs: [
+      { q: "¿Cuánto cuesta un traslado del aeropuerto de Auckland al centro?", a: "Depende de su dirección y del tamaño del grupo. Indique el trayecto en la página de reservas para ver el precio fijo de todo el vehículo antes de pagar." },
+      { q: "¿Hay que reservar el traslado al aeropuerto con antelación?", a: "Sí. La reserva en línea se cierra 24 horas antes de la recogida. Para una recogida más inmediata, llame al 022 355 2808." },
+      { q: "¿Qué datos del vuelo necesitan?", a: "Su número de vuelo. Es obligatorio en los trayectos al aeropuerto, para seguir el vuelo y ajustar la recogida." },
+      { q: "¿Cuántos pasajeros y maletas pueden llevar?", a: "Hasta 11 pasajeros en una furgoneta. Indique el número de bultos al reservar; se añade un remolque de equipaje cuando hace falta." },
+    ],
   },
   hobbitonFaqs: [
     { q: '¿Hay autobús de Auckland a Hobbiton?', a: 'Desde Auckland salen excursiones de un día en autocar con horarios fijos y plazas vendidas por persona. Un shuttle privado se cobra por vehículo y sale cuando usted elige, lo que conviene a familias y grupos que viajan juntos.' },
